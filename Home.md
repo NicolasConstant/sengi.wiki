@@ -2,5 +2,5 @@
 
 This wiki contains additional information about the software and project.
 
-* Labels definition
+* [Labels](https://github.com/NicolasConstant/sengi/wiki/Labels)
 * Hotkeys
