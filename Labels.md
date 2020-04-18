@@ -13,4 +13,5 @@ Sengi provides information via labels under the post's avatar
 * **Thread** The status is part of a thread
 * **X-Post** The status was cross-posted using a software like [moa](https://moa.party/) (functionality limited to Local TL due to API limitations)
 * **Old** The status was posted more than 3 months ago
+* **Remote** The status wasn't federated and was fetched remotely
 
