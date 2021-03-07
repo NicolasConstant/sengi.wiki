@@ -6,7 +6,7 @@
 
 [BirdsiteLIVE](https://github.com/NicolasConstant/BirdsiteLive) is a Twitter to ActivityPub bridge, but Sengi can support any other service as long as `@twitter_handle@instance.tld` returns the related twitter account. 
 
-We strongly encourage that whatever solution you choose, you auto-host your own instance for privacy reasons.
+We strongly encourage that whatever solution you choose, you self-host your own instance for privacy reasons.
 
 ## Setup the instance 
 
