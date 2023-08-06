@@ -27,13 +27,7 @@ Here are the most common commands:
 npm start
 ```
 
-### Run electron
-```
-npm run electron
-```
-
-### Build angular for publication 
-
+### Build angular for publication
 ```
 npm run build
 ```
