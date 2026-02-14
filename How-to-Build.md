@@ -2,10 +2,15 @@
 ## Prerequisites 
 ### Node.js
 
-You will need [Node.js](https://nodejs.org/en/) v10 installed
-(due to Angular 7 incompatibilities, don't use v11 or higher)
+You will need [Node.js](https://nodejs.org/en/) v10 installed, like 10.13.0 (due to Angular 7 incompatibilities, don't use v11 or higher).
 
-If you need multiple node.js versions on your computer, you can use the `nvm` software. 
+We recommend using `nvm` to install and manage your node.js version, for Windows:
+
+```
+winget install --id "CoreyButler.NVMforWindows" --source winget
+nvm install 10.13.0
+nvm use 10.13.0
+```
 
 ### Angular CLI
 
