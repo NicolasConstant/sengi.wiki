@@ -13,3 +13,4 @@ This wiki contains additional information about the software and project.
 
 ## Dev information
 * [How to build](https://github.com/NicolasConstant/sengi/wiki/How-to-Build)
+* [How to create a new Theme](https://github.com/NicolasConstant/sengi/wiki/How-to-Create-New-Theme)
