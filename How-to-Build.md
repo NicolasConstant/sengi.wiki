@@ -2,27 +2,27 @@
 ## Prerequisites 
 ### Node.js
 
-You will need [Node.js](https://nodejs.org/en/) v10 installed, like 10.13.0 (due to Angular 7 incompatibilities, don't use v11 or higher).
+You will need [Node.js](https://nodejs.org/en/) v26 installed, like 26.7.0.
 
 We recommend using `nvm` to install and manage your node.js version, for Windows:
 
 ```
 winget install --id "CoreyButler.NVMforWindows" --source winget
-nvm install 10.13.0
-nvm use 10.13.0
+nvm install 26.7.0
+nvm use 26.7.0
 ```
 
 ### Angular CLI
 
 If you never installed Angular CLI, run:
 ```
-npm install @angular/cli@7.3.0 --global
+npm install @angular/cli@22.3.0 --global
 ```
 
 ## Restore packages 
 In the root folder, run:
 ```
-npm install
+npm ci
 ```
 
 ## Build and run the project
